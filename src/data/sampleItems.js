@@ -1,3 +1,4 @@
+//sample data
 export const sampleItems = [
   { _id: 'sample-1', name: 'Wireless Headphones', description: 'Noise-cancelling over-ear headphones with 30-hour battery life.', category: 'Electronics', price: 89.99, image: '' },
   { _id: 'sample-2', name: 'Organic Cotton T-Shirt', description: 'Soft, breathable unisex t-shirt in multiple colors.', category: 'Clothing', price: 24.99, image: '' },
